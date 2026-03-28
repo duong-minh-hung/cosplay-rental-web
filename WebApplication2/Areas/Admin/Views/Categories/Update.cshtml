@@ -1,0 +1,26 @@
+﻿@model WebApplication2.Models.Category
+@using Microsoft.AspNetCore.Mvc.Rendering
+@{
+    ViewData["Title"] = "Edit";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml";
+}
+
+<h2 class="mb-4 text-primary">Chỉnh sửa danh mục</h2>
+
+<form asp-action="Update" method="post" enctype="multipart/form-data" class="border p-4 shadow-sm rounded bg-light">
+    <input type="hidden" asp-for="Id" />
+
+
+    
+    <div class="form-group mb-3">
+        <label asp-for="Name" class="fw-bold">Tên danh mục</label>
+        <input asp-for="Name" class="form-control" placeholder="nhập lại tên danh mục" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+
+   
+
+    <button type="submit" class="btn btn-warning">✏️ Cập nhật</button>
+    <a asp-asp-controller="Categories" asp-action="Index" class="btn btn-secondary">❌ Thoát</a>
+</form>

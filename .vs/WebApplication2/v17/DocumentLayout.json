@@ -1,0 +1,915 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\chathub\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\chathub\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\views\\home\\searchresults.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\home\\searchresults.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\models\\sd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\sd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\models\\paymentresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\paymentresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\areas\\admin\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\areas\\admin\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\areas\\admin\\views\\product\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\areas\\admin\\views\\product\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\areas\\admin\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\areas\\admin\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\areas\\admin\\views\\product\\display.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\areas\\admin\\views\\product\\display.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\areas\\admin\\views\\categories\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\areas\\admin\\views\\categories\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\areas\\admin\\views\\categories\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\areas\\admin\\views\\categories\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\areas\\admin\\views\\product\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\areas\\admin\\views\\product\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\areas\\admin\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\areas\\admin\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\controllers\\shoppingcartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\shoppingcartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\services\\vnpayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\services\\vnpayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\services\\ivnpayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\services\\ivnpayservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\models\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\views\\shoppingcart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\shoppingcart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\views\\shoppingcart\\thanhcong.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\shoppingcart\\thanhcong.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\views\\shoppingcart\\ordercompleted.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\shoppingcart\\ordercompleted.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\views\\shoppingcart\\thatbai.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\shoppingcart\\thatbai.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\views\\shoppingcart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\shoppingcart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\models\\repositories\\shoppingcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\repositories\\shoppingcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\libraries\\vnpaylibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\libraries\\vnpaylibrary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\models\\extensions\\sessionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\extensions\\sessionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\areas\\admin\\views\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\areas\\admin\\views\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\models\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|c:\\users\\hung\\downloads\\do_an_mon_hoc\\cosplay-rental-web\\webapplication2\\webapplication2\\models\\repositories\\efproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC986240-3220-489D-8E8E-8C36C9D81C99}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\repositories\\efproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Phong\\source\\repos\\WebApplication2\\WebApplication2\\Migrations\\20250320081104_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "chathub.cs",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\chathub\\chathub.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\chathub\\chathub.cs",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\chathub\\chathub.cs",
+              "RelativeToolTip": "WebApplication2\\chathub\\chathub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T13:10:19.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "WebApplication2\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-20T06:45:05.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "WebApplication2\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-18T08:02:02.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "homeController.cs",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Controllers\\homeController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Areas\\Admin\\Controllers\\homeController.cs",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Controllers\\homeController.cs",
+              "RelativeToolTip": "WebApplication2\\Areas\\Admin\\Controllers\\homeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T07:29:00.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SearchResults.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Views\\Home\\SearchResults.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Home\\SearchResults.cshtml",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Views\\Home\\SearchResults.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Home\\SearchResults.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-01T04:57:13.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAswBkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T14:57:02.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApplication2\\appsettings.json",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\appsettings.json",
+              "RelativeToolTip": "WebApplication2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-20T08:08:46.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "WebApplication2\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAC8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T06:39:04.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\Category.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T08:12:04.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Program.cs",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Program.cs",
+              "RelativeToolTip": "WebApplication2\\Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAABUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T06:12:49.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-20T06:28:12.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "WebApplication2\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowBYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T09:32:21.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SD.cs",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\SD.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\SD.cs",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\SD.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\SD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T07:09:06.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "WebApplication2\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\appsettings.Development.json",
+              "RelativeToolTip": "WebApplication2\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-19T04:39:48.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\Product.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T08:11:30.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PaymentResponseModel.cs",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\PaymentResponseModel.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\PaymentResponseModel.cs",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\PaymentResponseModel.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\PaymentResponseModel.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T00:02:19.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrderDetail.cs",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\OrderDetail.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\OrderDetail.cs",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\OrderDetail.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\OrderDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T08:18:27.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WebApplication2\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAGAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-18T07:54:34.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "productController.cs",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Controllers\\productController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Areas\\Admin\\Controllers\\productController.cs",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Controllers\\productController.cs",
+              "RelativeToolTip": "WebApplication2\\Areas\\Admin\\Controllers\\productController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T06:30:24.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "categoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Controllers\\categoriesController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Areas\\Admin\\Controllers\\categoriesController.cs",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Controllers\\categoriesController.cs",
+              "RelativeToolTip": "WebApplication2\\Areas\\Admin\\Controllers\\categoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T07:24:06.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Views\\home\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Areas\\Admin\\Views\\home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Views\\home\\Index.cshtml",
+              "RelativeToolTip": "WebApplication2\\Areas\\Admin\\Views\\home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-17T07:27:59.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Views\\Product\\Add.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Areas\\Admin\\Views\\Product\\Add.cshtml",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Views\\Product\\Add.cshtml",
+              "RelativeToolTip": "WebApplication2\\Areas\\Admin\\Views\\Product\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-21T14:21:30.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Views\\Product\\Delete.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Areas\\Admin\\Views\\Product\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Views\\Product\\Delete.cshtml",
+              "RelativeToolTip": "WebApplication2\\Areas\\Admin\\Views\\Product\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-21T14:21:38.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Display.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Views\\Product\\Display.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Areas\\Admin\\Views\\Product\\Display.cshtml",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Views\\Product\\Display.cshtml",
+              "RelativeToolTip": "WebApplication2\\Areas\\Admin\\Views\\Product\\Display.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-21T14:21:46.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "WebApplication2\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-21T14:03:45.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "WebApplication2\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-18T08:28:48.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Views\\Categories\\Add.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Areas\\Admin\\Views\\Categories\\Add.cshtml",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Views\\Categories\\Add.cshtml",
+              "RelativeToolTip": "WebApplication2\\Areas\\Admin\\Views\\Categories\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-21T14:19:17.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Views\\Categories\\Update.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Areas\\Admin\\Views\\Categories\\Update.cshtml",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Views\\Categories\\Update.cshtml",
+              "RelativeToolTip": "WebApplication2\\Areas\\Admin\\Views\\Categories\\Update.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABgAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-21T14:21:20.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "RelativeToolTip": "WebApplication2\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-21T14:05:16.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "RelativeToolTip": "WebApplication2\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-21T14:21:59.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "VnPayService.cs",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Services\\VnPayService.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Services\\VnPayService.cs",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Services\\VnPayService.cs",
+              "RelativeToolTip": "WebApplication2\\Services\\VnPayService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T00:03:49.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IVnPayService.cs",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Services\\IVnPayService.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Services\\IVnPayService.cs",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Services\\IVnPayService.cs",
+              "RelativeToolTip": "WebApplication2\\Services\\IVnPayService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T00:03:48.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ProductImage.cs",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\ProductImage.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\ProductImage.cs",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\ProductImage.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\ProductImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T08:12:06.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ShoppingCartController.cs",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Controllers\\ShoppingCartController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\ShoppingCartController.cs",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Controllers\\ShoppingCartController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\ShoppingCartController.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAwwE8AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T14:30:51.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Views\\ShoppingCart\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\ShoppingCart\\Checkout.cshtml",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Views\\ShoppingCart\\Checkout.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\ShoppingCart\\Checkout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-21T14:20:21.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAuwGMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-20T06:29:14.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "WebApplication2\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "WebApplication2\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAABMBAAAAAAAAAAAkwCQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-03-21T08:27:55.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAmwFkAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-21T08:36:17.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\Order.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\Order.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBgAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T08:17:24.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ThanhCong.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Views\\ShoppingCart\\ThanhCong.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\ShoppingCart\\ThanhCong.cshtml",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Views\\ShoppingCart\\ThanhCong.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\ShoppingCart\\ThanhCong.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-19T05:19:01.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "thatbai.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Views\\ShoppingCart\\thatbai.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\ShoppingCart\\thatbai.cshtml",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Views\\ShoppingCart\\thatbai.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\ShoppingCart\\thatbai.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-19T05:24:46.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "OrderCompleted.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Views\\ShoppingCart\\OrderCompleted.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\ShoppingCart\\OrderCompleted.cshtml",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Views\\ShoppingCart\\OrderCompleted.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\ShoppingCart\\OrderCompleted.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-21T14:21:41.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Views\\ShoppingCart\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\ShoppingCart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Views\\ShoppingCart\\Index.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\ShoppingCart\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-21T14:25:12.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\CartItem.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T14:08:50.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Home\\About.cshtml",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-29T14:31:22.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "VnPayLibrary.cs",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Libraries\\VnPayLibrary.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Libraries\\VnPayLibrary.cs",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Libraries\\VnPayLibrary.cs",
+              "RelativeToolTip": "WebApplication2\\Libraries\\VnPayLibrary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T00:02:36.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "SessionExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\Extensions\\SessionExtensions.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\Extensions\\SessionExtensions.cs",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\Extensions\\SessionExtensions.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\Extensions\\SessionExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-22T07:16:18.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T08:12:02.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T06:33:19.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\ApplicationDbContext.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T06:11:55.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Views\\Categories\\Delete.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Areas\\Admin\\Views\\Categories\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Areas\\Admin\\Views\\Categories\\Delete.cshtml",
+              "RelativeToolTip": "WebApplication2\\Areas\\Admin\\Views\\Categories\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-21T14:21:03.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "WebApplication2\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "WebApplication2\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-03-20T06:27:19.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ShoppingCart.cs",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\Repositories\\ShoppingCart.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\Repositories\\ShoppingCart.cs",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\Repositories\\ShoppingCart.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\Repositories\\ShoppingCart.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-22T07:17:31.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\Repositories\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\Repositories\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\Repositories\\IProductRepository.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\Repositories\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-22T07:59:59.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "EFProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\Repositories\\EFProductRepository.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\Repositories\\EFProductRepository.cs",
+              "ToolTip": "C:\\Users\\HUNG\\Downloads\\Do_an_mon_hoc\\cosplay-rental-web\\WebApplication2\\WebApplication2\\Models\\Repositories\\EFProductRepository.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\Repositories\\EFProductRepository.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-22T08:00:04.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "20250320081104_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\Phong\\source\\repos\\WebApplication2\\WebApplication2\\Migrations\\20250320081104_Initial.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Phong\\source\\repos\\WebApplication2\\WebApplication2\\Migrations\\20250320081104_Initial.cs",
+              "ToolTip": "C:\\Users\\Phong\\source\\repos\\WebApplication2\\WebApplication2\\Migrations\\20250320081104_Initial.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Phong\\source\\repos\\WebApplication2\\WebApplication2\\Migrations\\20250320081104_Initial.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-20T08:11:05.085Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

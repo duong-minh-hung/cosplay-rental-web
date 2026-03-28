@@ -1,0 +1,29 @@
+﻿
+<div class="container mt-5 text-center">
+    <h2 class="mb-4 text-success">Thuê thanh cong</h2>
+    <p>Mã đơn hàng: @Model.Id</p>
+    <p>Ngày đặt hàng: @Model.OrderDate.ToString("dd/MM/yyyy HH:mm")</p>
+    <p>Thời gian giữ đồ <strong>3 ngày</strong> sau ngày nhận đồ</p>
+
+    <h4>Chi tiết sản phẩm:</h4>
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>Tên sản phẩm</th>
+                <th>Giá</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model.OrderDetails)
+            {
+                <tr>
+                    <td>@item.Product?.Name</td>
+                    <td>@item.Price.ToString("N0") ₫</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+    <a asp-action="Index" class="btn btn-primary btn-lg mt-3">
+        <i class="fas fa-home"></i> Về giỏ hàng
+    </a>
+</div>

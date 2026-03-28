@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "WebApplication2.Controllers.ChatBotController",
+    "Method": "Ask",
+    "RelativePath": "api/ChatBot/ask",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "WebApplication2.Controllers.ChatRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

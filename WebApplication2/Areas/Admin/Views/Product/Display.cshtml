@@ -1,0 +1,22 @@
+﻿@model WebApplication2.Models.Product
+@{
+    ViewData["Title"] = "Display";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml";
+}
+
+<h2 class="text-primary">@Model.Name</h2>
+
+<div class="border p-4 shadow-sm rounded bg-light">
+    <h3 class="text-success">Giá thuê: @Model.Price.ToString("N0") ₫</h3>
+
+    <p class="text-muted">@Model.Description</p>
+
+    @if (!string.IsNullOrEmpty(Model.ImageUrl))
+    {
+        <div class="mb-3">
+            <img src="@Model.ImageUrl" alt="Product Image" class="img-thumbnail" style="max-width: 200px; border-radius: 10px;" />
+        </div>
+    }
+</div>
+
+<a asp-action="Index" class="btn btn-secondary mt-3">⬅ Back to List</a>

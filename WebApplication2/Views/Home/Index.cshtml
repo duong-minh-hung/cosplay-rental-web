@@ -1,0 +1,194 @@
+﻿@model IEnumerable<Product>
+@{
+    ViewData["Title"] = "Home Page";
+    int numofQuantity = 1;
+}
+<div class="slider">
+    <div class="slides">
+        <div class="slide">
+            <img src="~/images/backgroundshop.png" alt="ảnh bìa của shop">
+        </div>
+        <div class="slide">
+            <img src="~/images/shu-黍-cosplay.jpg" alt="Ảnh Minh Họa">
+        </div>
+        <div class="slide">
+            <img src="~/images/Cheshire-Cosplay.jpg" alt="Ảnh Minh Họa">
+        </div>
+        @* <div class="slide"> *@
+        @*    <img src="~/images/bean.jpg" alt="bean">  *@
+        @*    <div class="content">  *@
+        @*        <h2>Figure bean</h2>  *@
+        @*        <p>mấy con bean cute phô mai que</p>  *@
+        @*         <a href="#" class="btn">Đặt hàng</a>  *@
+        @*     </div>  *@
+        @* </div>  *@
+        @* <div class="slide">  *@
+        @*     <img src="~/images/surtr.jpg" alt="ảnh minh họa figure surtr">  *@
+        @*     <div class="content">  *@
+        @*        <h2>surtr skin bikini</h2>  *@
+        @*         <p>hàng giới hạn húp lẹ kẻo hết</p>  *@
+        @*         <a href="#" class="btn">Đặt hàng</a>  *@
+        @*    </div> *@
+        @* </div> *@
+    </div>
+    <button class="prev">&#10094;</button>
+    <button class="next">&#10095;</button>
+</div>
+<script>
+    let index = 0;
+    const slides = document.querySelector(".slides");
+    const totalSlides = document.querySelectorAll(".slide").length;
+    let autoSlide;
+
+    function updateSlide() {
+        slides.style.transform = `translateX(${-index * 100}%)`;
+    }
+
+    function nextSlide() {
+        index = (index + 1) % totalSlides;
+        updateSlide();
+    }
+
+    function prevSlide() {
+        index = (index - 1 + totalSlides) % totalSlides;
+        updateSlide();
+    }
+
+    function startAutoSlide() {
+        autoSlide = setInterval(nextSlide, 3000); // Chuyển ảnh mỗi 3 giây
+    }
+
+    function stopAutoSlide() {
+        clearInterval(autoSlide);
+    }
+
+    document.querySelector(".next").addEventListener("click", function() {
+        nextSlide();
+        stopAutoSlide();
+        startAutoSlide();
+    });
+
+    document.querySelector(".prev").addEventListener("click", function() {
+        prevSlide();
+        stopAutoSlide();
+        startAutoSlide();
+    });
+
+    startAutoSlide(); // Bắt đầu tự động lướt ngay khi trang tải
+</script>
+
+<section class="py-4">
+    <div class="container px-4 px-lg-5 mt-5" style="border: 2px solid black;">
+        <div class="row gx-4 gx-lg-5 row-cols-2 row-cols-md-3 row-cols-xl-4 justify-content-center">
+            @foreach (var item in Model)
+            {
+                <div class="col mb-5">
+                    <div class="card shadow-lg border-0 rounded-3 h-100">
+                        <img src="@item.ImageUrl" class="card-img-top" alt="@item.Name" style="height: 300px; object-fit: cover;">
+                        <div class="card-body text-center d-flex flex-column">
+                            <h5 class="card-title">@item.Name</h5>
+                            <p class="text-muted">Giá Thuê: <strong>@item.Price.ToString("N0") đ</strong></p>
+                            <div class="mt-auto">
+                                <a asp-controller="ShoppingCart" asp-action="AddtoCart" asp-route-productId="@item.Id" asp-route-quantity="@numofQuantity" class="btn btn-outline-dark w-100">
+                                    <i class="bi-cart-fill me-1"></i> Thuê
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>
+@if (TempData["PopupMessage"] != null)
+{
+    <div id="popupOverlay" class="popup-overlay">
+        <div class="popup-box">
+            <div class="popup-header">
+                <span class="popup-title">⚜ Thông Báo</span>
+                <button class="popup-close" onclick="closePopup()">×</button>
+            </div>
+            <div class="alert alert-success">
+                @Html.Raw(TempData["PopupMessage"])
+            </div>
+        </div>
+    </div>
+}
+<script>
+    function closePopup() {
+        const overlay = document.getElementById("popupOverlay");
+        if (overlay) {
+            overlay.style.display = "none";
+        }
+    }
+</script>
+<div id="chatToggle" onclick="toggleChatBox()">💬 Tư vấn</div>
+
+<div id="chatBox">
+    <div id="chatHeader" onclick="toggleChatBox()">💬 Hỗ trợ tư vấn</div>
+    <div id="chatMessages">
+        <ul id="messagesList"></ul>
+    </div>
+    <div id="chatInput">
+        <input type="text" id="userInput" placeholder="Tên bạn" />
+        <input type="text" id="messageInput" placeholder="Nhập tin nhắn..." />
+        <button onclick="sendMessage()">Gửi</button>
+    </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/6.0.0/signalr.min.js"></script>
+<script>
+    const connection = new signalR.HubConnectionBuilder()
+        .withUrl("/chathub")
+        .build();
+
+    connection.on("ReceiveMessage", function (user, message) {
+        const li = document.createElement("li");
+        li.textContent = `${user}: ${message}`;
+        document.getElementById("messagesList").appendChild(li);
+    });
+
+    connection.start().catch(err => console.error("Lỗi khởi tạo SignalR:", err.toString()));
+
+    async function sendMessage() {
+        const user = document.getElementById("userInput").value || "Ẩn danh";
+        const message = document.getElementById("messageInput").value;
+
+        if (message.trim() === "") return;
+
+        // Gửi qua SignalR (hiển thị người dùng)
+        connection.invoke("SendMessage", user, message).catch(err => console.error("Lỗi SignalR:", err.toString()));
+        document.getElementById("messageInput").value = "";
+
+        // Gửi tới API ChatBot
+        try {
+            const response = await fetch("/api/ChatBot/ask", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({ message }) // phải trùng với tên property trong C#
+            });
+
+            if (!response.ok) {
+                const errorText = await response.text();
+                throw new Error(`API lỗi: ${response.status} - ${errorText}`);
+            }
+
+            const data = await response.json();
+            const liBot = document.createElement("li");
+            liBot.textContent = `Hệ thống: ${data.reply}`;
+            document.getElementById("messagesList").appendChild(liBot);
+        } catch (error) {
+            const liError = document.createElement("li");
+            liError.textContent = "Hệ thống: Xin lỗi, hiện tại không phản hồi được.";
+            document.getElementById("messagesList").appendChild(liError);
+            console.error("Lỗi gọi ChatBot API:", error);
+        }
+    }
+
+    function toggleChatBox() {
+        const chatBox = document.getElementById("chatBox");
+        chatBox.classList.toggle("open");
+    }
+</script>
+

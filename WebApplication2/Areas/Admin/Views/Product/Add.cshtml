@@ -1,0 +1,36 @@
+﻿@model WebApplication2.Models.Product
+@using Microsoft.AspNetCore.Mvc.Rendering
+@{
+    ViewData["Title"] = "Add";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml";
+}
+
+<h2 class="mb-4 text-primary">Thêm đồ cosplay mới</h2>
+
+<form asp-action="Add" method="post" enctype="multipart/form-data" class="border p-4 shadow-sm rounded bg-light">
+    <div class="form-group mb-3">
+        <label asp-for="Name" class="fw-bold">Tên nhân vật</label>
+        <input asp-for="Name" class="form-control" placeholder="Nhập tên" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mb-3">
+        <label asp-for="Price" class="fw-bold">Giá</label>
+        <input asp-for="Price" class="form-control" placeholder="Nhập giá" />
+        <span asp-validation-for="Price" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mb-3">
+        <label asp-for="CategoryId" class="fw-bold">Danh mục</label>
+        <select asp-for="CategoryId" asp-items="ViewBag.Categories" class="form-control">
+            <option value="">Chọn danh mục</option>
+        </select>
+    </div>
+
+    <div class="form-group mb-3">
+        <label asp-for="ImageUrl" class="fw-bold">Ảnh minh hoa đồ cho thuê</label>
+        <input type="file" asp-for="ImageUrl" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-success">➕ Thêm đồ cho thuê</button>
+</form>

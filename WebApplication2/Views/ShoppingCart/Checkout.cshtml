@@ -1,0 +1,92 @@
+﻿@model Order
+
+<h2>Checkout</h2>
+
+<form asp-action="Checkout" method="post">
+    <div class="form-group">
+        <table class="table table-bordered" style="width:100%;">
+            <thead>
+                <tr>
+                    <th>Tên sản phẩm</th>
+                    <th>Giá</th>
+                    <th>Thành tiền</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model.OrderDetails)
+                {
+                    <tr>
+                        <td>@(item.Product?.Name ?? "Không có sản phẩm")</td>
+                        <td>@item.Price.ToString("N0") ₫</td>
+                        <td>@item.Price.ToString("N0") ₫</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    <div class="form-group mt-3">
+        <label asp-for="ShippingAddress">Địa chỉ giao hàng</label>
+        <input asp-for="ShippingAddress" class="form-control" />
+        <span asp-validation-for="ShippingAddress" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mt-3">
+        <label asp-for="Notes">Ghi chú</label>
+        <textarea asp-for="Notes" class="form-control"></textarea>
+        <span asp-validation-for="Notes" class="text-danger"></span>
+    </div>
+    @section Scripts {
+        <partial name="_ValidationScriptsPartial" />
+    }
+
+    <div class="form-group mt-4">
+        <h4 class="text-info">Chọn phương thức thanh toán:</h4>
+
+        <div class="form-check">
+            <input class="form-check-input" type="radio" name="paymentMethod" id="cod" value="COD" checked />
+            <label class="form-check-label" for="cod">Thanh toán khi nhận hàng (COD)</label>
+        </div>
+
+        <div class="form-check">
+            <input class="form-check-input" type="radio" name="paymentMethod" id="bank" value="BankTransfer" />
+            <label class="form-check-label" for="bank">Chuyển khoản ngân hàng</label>
+        </div>
+
+        <div class="form-check">
+            <input class="form-check-input" type="radio" name="paymentMethod" id="vnpay" value="VNPAY" />
+            <label class="form-check-label" for="vnpay">Thanh toán qua VNPay</label>
+        </div>
+
+        <!-- Mã QR cho chuyển khoản (ẩn mặc định) -->
+        <div id="qrCodeContainer" class="text-center mt-3" style="display: none;">
+            <p>Quét mã QR để thanh toán:</p>
+            <img src="~/images/QR.jpg" alt="Mã QR thanh toán" class="img-fluid rounded" style="max-width: 250px;" />
+        </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary mt-4">Đặt hàng</button>
+</form>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const bankTransferRadio = document.getElementById("bank");
+        const codRadio = document.getElementById("cod");
+        const vnpayRadio = document.getElementById("vnpay");
+        const qrCodeContainer = document.getElementById("qrCodeContainer");
+
+        function toggleQRCode() {
+            if (bankTransferRadio.checked) {
+                qrCodeContainer.style.display = "block";
+            } else {
+                qrCodeContainer.style.display = "none";
+            }
+        }
+
+        bankTransferRadio.addEventListener("change", toggleQRCode);
+        codRadio.addEventListener("change", toggleQRCode);
+        vnpayRadio.addEventListener("change", toggleQRCode);
+
+        toggleQRCode(); // Gọi 1 lần lúc load để đúng trạng thái ban đầu
+    });
+</script>
